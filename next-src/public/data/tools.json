@@ -3632,6 +3632,21 @@
       ]
     },
     {
+      "id": 96,
+      "name": "LobbyClip",
+      "category": "video",
+      "categories": ["video"],
+      "icon": "fa-video",
+      "desc": "两张人物或宠物照片制作短双人视频；视频按次付费，照片布局和PNG免费",
+      "tags": ["vip", "online"],
+      "toolTags": ["需登录（视频）", "网页版"],
+      "url": "https://www.lobbyclip.com/",
+      "platform": ["web"],
+      "pricing": [{"plan": "照片布局与PNG", "price": 0, "unit": "", "quota": "免登录预览两张照片布局并下载PNG；不包括AI视频", "highlight": false}, {"plan": "AI双人视频（起价）", "price": 4.99, "unit": "USD/视频", "quota": "按视频付费，无订阅；支持1–15秒，480p/720p", "highlight": true}],
+      "valueTag": "视频付费，照片PNG免费",
+      "highlights": ["两张人物或宠物照片合拍", "9:16、16:9、1:1画幅", "照片布局PNG免登录免费", "视频单次付费，无订阅"]
+    },
+    {
       "id": 95,
       "name": "简历优化",
       "category": "office",
